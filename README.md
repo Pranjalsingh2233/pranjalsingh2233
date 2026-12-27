@@ -46,15 +46,27 @@ I build full-stack web applications with Node.js, React.js and Next.js, and I in
 
 ## 🚀 Projects
 
-| Project | Description | Tech | Live |
-|---|---|---|---|
-| **ChatGPT Clone** | AI chat app with OpenAI API integration and JWT authentication | React.js, Node.js, Express.js, MongoDB, OpenAI API | [Demo](https://chatgpt-ai-chat.netlify.app) |
-| **Zerodha Clone** | Trading platform clone with JWT auth and a responsive React dashboard | MERN Stack, JWT | [Demo](https://zeroddha-frontend.netlify.app) |
-| **Wanderlust** | Travel accommodation web app with secure auth and MVC architecture | Node.js, Express.js, MongoDB | [Demo](https://wanderlust-qw1e.onrender.com) |
+### 🔎 LeadGen Pro: Lead Generation and Outreach CRM
+Find local businesses, filter outreach opportunities and manage saved leads in custom CRM lists.
+
+- Lead search powered by the DataForSEO API, with server-side filters and Redis caching that serves repeat searches without extra API credits.
+- JWT and email OTP authentication, rate limiting, credit usage tracking, and saved-lead lists with CSV export.
+
+**Tech:** Next.js, React, Node.js, Express.js, MongoDB, Redis, DataForSEO API
+**Live:** [lead-gen-pro-murex.vercel.app](https://lead-gen-pro-murex.vercel.app/)
+
+### 🤖 AskPranjal AI: AI Chat Workspace
+AI chat app with saved conversations, image and code attachments, and markdown replies.
+
+- JWT cookie authentication and user-scoped conversation threads.
+- OpenAI integration with automatic Gemini fallback for reliable responses.
+
+**Tech:** React.js (Vite), Node.js, Express.js, MongoDB, OpenAI API, Gemini API
+**Live:** [chatgpt-ai-chat.netlify.app](https://chatgpt-ai-chat.netlify.app/)
 
 ## 🎓 Education
 
-- **BCA**, Mahatma Gandhi Kashi Vidyapith University (2024), CGPA 7.26
+- **BCA**, Mahatma Gandhi Kashi Vidyapith University (2024)
 - Certifications: MERN Stack Web Development; Java and DSA (Apna College)
 
 ## 📫 Contact
